@@ -23,6 +23,8 @@ Thumbs.db
 *.log
 *.tmp
 
+
+
 # Docker (щоб не класти контекст у сам себе зациклено — опційно)
 # Dockerfile
 # .dockerignore
